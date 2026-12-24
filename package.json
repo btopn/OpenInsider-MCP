@@ -1,6 +1,6 @@
 {
   "name": "openinsider-mcp",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "MCP server that exposes openinsider.com to any MCP compatible client.",
   "license": "MIT",
   "author": "btopn",

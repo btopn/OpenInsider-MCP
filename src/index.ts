@@ -20,7 +20,7 @@ import { dailyShortVolume } from "./tools/dailyShortVolume.js";
 import { failuresToDeliver } from "./tools/failuresToDeliver.js";
 import { quote } from "./tools/quote.js";
 
-const server = new McpServer({ name: "openinsider-mcp", version: "0.3.0" });
+const server = new McpServer({ name: "openinsider-mcp", version: "0.3.4" });
 
 const periodSchema = z.enum(["day", "week", "month", "quarter", "year"]);
 const txFilterSchema = z.enum(["all", "buys", "sells"]);
